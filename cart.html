@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | Maa Kali</title>
+  <meta name="description" content="Review Thekua and Achar items in your shopping cart.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="cart">
+  <div class="site-bg"></div>
+
+  <header class="topbar clone-header">
+    <div class="container nav-wrap clone-nav-wrap">
+      <a class="brand clone-brand" href="./index.html#home" aria-label="Maa Kali home">
+        <img class="clone-brand-logo-image" src="./images/logo-transparent.png" alt="Maa Kali Mithas and Zaika">
+      </a>
+      <nav class="nav-links clone-nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#products" class="active">Shop</a>
+        <a href="./index.html#siteFooter">About Us</a>
+        <a href="./index.html#siteFooter">Our Story</a>
+        <a href="./index.html#siteFooter">Contact</a>
+      </nav>
+      <div class="clone-header-tools">
+        <a class="header-icon-link" href="./index.html#products" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20L16.65 16.65"></path></svg>
+        </a>
+        <a class="header-icon-link" href="./order-history.html" aria-label="Your account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20C5.8 16.8 8.5 15 12 15C15.5 15 18.2 16.8 20 20"></path></svg>
+        </a>
+        <a class="cart-btn cart-btn-clone" href="./cart.html" aria-label="Open cart page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.6"></circle><circle cx="18" cy="20" r="1.6"></circle><path d="M3 4H5L7.4 15H18.2L21 8H8"></path></svg>
+          <span data-cart-count class="cart-count cart-count-clone">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="commerce-page">
+    <section class="container commerce-top-features">
+      <div class="commerce-feature-card">
+        <strong>100% Natural</strong>
+        <span>No Preservatives</span>
+      </div>
+      <div class="commerce-feature-card">
+        <strong>Traditional Recipe</strong>
+        <span>Made with love</span>
+      </div>
+      <div class="commerce-feature-card">
+        <strong>Hygienically Packed</strong>
+        <span>For your safety</span>
+      </div>
+      <div class="commerce-feature-card">
+        <strong>Fast Delivery</strong>
+        <span>Across India</span>
+      </div>
+    </section>
+
+    <section class="container commerce-breadcrumb">
+      <a href="./index.html#home">Home</a>
+      <span>/</span>
+      <strong>Cart</strong>
+    </section>
+
+    <section class="container commerce-heading-row">
+      <div>
+        <h1>Your Cart</h1>
+        <p>Review your items, update quantity, and proceed to checkout.</p>
+      </div>
+      <aside class="shipping-progress-card">
+        <div class="shipping-progress-copy">
+          <strong id="cartProgressMessage">You are ₹999 away from FREE shipping!</strong>
+          <span id="cartProgressTarget">Free shipping above ₹999</span>
+        </div>
+        <div class="shipping-progress-bar">
+          <span id="cartProgressFill"></span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="container commerce-cart-grid">
+      <div class="commerce-panel commerce-cart-panel">
+        <div class="commerce-panel-head">
+          <h2>Cart Items (<span id="cartItemsCount">0</span>)</h2>
+          <div class="cart-panel-columns" aria-hidden="true">
+            <span>Product</span>
+            <span>Price</span>
+            <span>Quantity</span>
+            <span>Total</span>
+          </div>
+        </div>
+        <ul id="cartItems" class="cart-items commerce-cart-items"></ul>
+        <div class="commerce-cart-actions">
+          <a class="btn btn-light commerce-secondary-btn" href="./index.html#products">Continue Shopping</a>
+          <button id="clearCartBtn" class="btn btn-light commerce-secondary-btn" type="button">Clear Cart</button>
+        </div>
+      </div>
+
+      <aside class="commerce-panel commerce-summary-panel">
+        <h3>Order Summary</h3>
+        <div class="summary-line">
+          <span>Subtotal (<span id="cartSummaryCount">0</span> items)</span>
+          <strong id="cartSubtotal">&#8377;0</strong>
+        </div>
+        <div class="summary-line">
+          <span>Shipping Charges</span>
+          <strong id="cartShipping">&#8377;0</strong>
+        </div>
+        <button class="coupon-row" type="button">Apply Coupon Code</button>
+        <div class="summary-line total">
+          <span>Total Amount</span>
+          <strong id="cartTotal">&#8377;0</strong>
+        </div>
+        <p class="summary-caption">Inclusive of all taxes</p>
+        <div class="summary-note">Free shipping on orders above ₹999</div>
+        <div class="summary-actions">
+          <a id="goCheckoutBtn" class="btn btn-primary full-width commerce-primary-btn" href="./checkout.html">Proceed to Checkout</a>
+          <button class="btn btn-light full-width commerce-secondary-btn" type="button">Save Cart for Later</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="container commerce-bottom-features">
+      <div class="commerce-bottom-item">
+        <strong>Secure Payments</strong>
+        <span>100% safe &amp; secure transactions</span>
+      </div>
+      <div class="commerce-bottom-item">
+        <strong>Easy Returns</strong>
+        <span>7-day easy returns</span>
+      </div>
+      <div class="commerce-bottom-item">
+        <strong>Customer Support</strong>
+        <span>We're here to help you</span>
+      </div>
+      <div class="commerce-bottom-item">
+        <strong>Best Quality</strong>
+        <span>Authentic &amp; fresh products</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-col">
+        <p class="footer-label">About</p>
+        <a href="./index.html#home">About Maa Kali</a>
+        <a href="./index.html#products">Shop Products</a>
+        <a href="./order-history.html">Track Orders</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Categories</p>
+        <a href="./index.html#products">Thekua</a>
+        <a href="./index.html#products">Achar</a>
+        <a href="./index.html#products">Combos</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Support</p>
+        <a href="./cart.html">Cart</a>
+        <a href="./checkout.html">Checkout</a>
+        <a href="mailto:contact@maakali.in">Email Support</a>
+      </div>
+      <div class="footer-col footer-col-wide">
+        <p class="footer-label">Contact</p>
+        <p class="footer-contact-line"><span>Email:</span> <a href="mailto:contact@maakali.in">contact@maakali.in</a></p>
+        <p class="footer-contact-line"><span>Phone:</span> <a href="tel:+919000000000">+91 90000 00000</a></p>
+        <p class="footer-contact-line"><span>Address:</span> Maa Kali Kitchen, Bihar, India</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copyline">Mithas&Zaika with homemade thekua and achar for every celebration.</p>
+      <p class="footer-powered">Powered by M&C Cluster</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

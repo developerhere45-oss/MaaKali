@@ -1,0 +1,67 @@
+[
+  {
+    "id": "MK3544121688",
+    "createdAt": "2026-05-04T22:57:21.216Z",
+    "updatedAt": "2026-05-04T22:58:12.033Z",
+    "status": "Order Confirmed",
+    "name": "chetri",
+    "phone": "9000000000",
+    "email": "kksk2@gmail.com",
+    "pincode": "781005",
+    "postOffice": "Dispur",
+    "city": "Kamrup",
+    "state": "Assam",
+    "address": "Dispur, Gmc, Kamrup, Assam, 781005",
+    "payment": "UPI",
+    "items": [
+      {
+        "id": "dhamaka-pack",
+        "name": "Dhamaka Pack",
+        "qty": 3,
+        "unitPrice": 449,
+        "lineTotal": 1347
+      }
+    ],
+    "totals": {
+      "subtotal": 1347,
+      "shipping": 0,
+      "total": 1347
+    }
+  },
+  {
+    "id": "MK3438773080",
+    "createdAt": "2026-05-04T22:39:47.730Z",
+    "updatedAt": "2026-05-04T22:58:09.828Z",
+    "status": "Order Confirmed",
+    "name": "Bittu mallah",
+    "phone": "6901331470",
+    "email": "developerhere45@gmail.com",
+    "pincode": "788734",
+    "postOffice": "Anipur",
+    "city": "Hailakandi",
+    "state": "Assam",
+    "address": "Anipur, NA, Hailakandi, Assam, 788734",
+    "payment": "Cash on Delivery",
+    "items": [
+      {
+        "id": "baroi-chutney",
+        "name": "Baroi Chutney",
+        "qty": 1,
+        "unitPrice": 199,
+        "lineTotal": 199
+      },
+      {
+        "id": "mango-achar",
+        "name": "Grandma Mango Achar",
+        "qty": 2,
+        "unitPrice": 379,
+        "lineTotal": 758
+      }
+    ],
+    "totals": {
+      "subtotal": 957,
+      "shipping": 79,
+      "total": 1036
+    }
+  }
+]

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Maa Kali</title>
+  <meta name="description" content="Owner dashboard for Maa Kali orders and Excel export.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="admin">
+  <div class="site-bg"></div>
+  <header class="topbar clone-header">
+    <div class="container nav-wrap clone-nav-wrap">
+      <a class="brand clone-brand" href="./index.html#home" aria-label="Maa Kali home">
+        <img class="clone-brand-logo-image" src="./images/logo-transparent.png" alt="Maa Kali Mithas and Zaika">
+      </a>
+      <nav class="nav-links clone-nav-links">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#products" class="active">Shop</a>
+        <a href="./index.html#siteFooter">About Us</a>
+        <a href="./index.html#siteFooter">Our Story</a>
+        <a href="./index.html#siteFooter">Contact</a>
+      </nav>
+      <div class="clone-header-tools">
+        <a class="header-icon-link" href="./index.html#products" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20L16.65 16.65"></path></svg>
+        </a>
+        <a class="header-icon-link" href="./order-history.html" aria-label="Your account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20C5.8 16.8 8.5 15 12 15C15.5 15 18.2 16.8 20 20"></path></svg>
+        </a>
+        <a class="cart-btn cart-btn-clone" href="./cart.html" aria-label="Open cart page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.6"></circle><circle cx="18" cy="20" r="1.6"></circle><path d="M3 4H5L7.4 15H18.2L21 8H8"></path></svg>
+          <span data-cart-count class="cart-count cart-count-clone">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell admin-shell">
+    <section class="container page-head admin-head">
+      <p class="badge">Owner Control</p>
+      <h1>Orders Dashboard</h1>
+      <p>See live orders, update statuses, and export the full order sheet to Excel.</p>
+    </section>
+
+    <section class="container admin-metrics" id="adminMetrics">
+      <article class="admin-metric-card glow-card">
+        <span>Total Orders</span>
+        <strong id="metricOrders">0</strong>
+      </article>
+      <article class="admin-metric-card glow-card">
+        <span>Pending Dispatch</span>
+        <strong id="metricPending">0</strong>
+      </article>
+      <article class="admin-metric-card glow-card">
+        <span>Delivered</span>
+        <strong id="metricDelivered">0</strong>
+      </article>
+      <article class="admin-metric-card glow-card">
+        <span>Total Revenue</span>
+        <strong id="metricRevenue">Rs.0</strong>
+      </article>
+    </section>
+
+    <section class="container admin-tools glow-card">
+      <div class="admin-tool-group">
+        <label class="admin-search">
+          <span>Search orders</span>
+          <input id="adminSearch" type="search" placeholder="Search by order id, customer, phone, city">
+        </label>
+      </div>
+      <div class="admin-tool-actions">
+        <button id="adminRefreshBtn" class="btn btn-light" type="button">Refresh</button>
+        <a id="adminExportBtn" class="btn btn-primary" href="http://localhost:3000/api/orders/export.xlsx">Download Excel</a>
+      </div>
+    </section>
+
+    <section class="container admin-table-wrap glow-card">
+      <div class="admin-table-head">
+        <div>
+          <h2>All Orders</h2>
+          <p id="adminStatusText">Loading order data...</p>
+        </div>
+      </div>
+      <div class="admin-table-scroll">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Order</th>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Amount</th>
+              <th>Payment</th>
+              <th>Status</th>
+              <th>Address</th>
+            </tr>
+          </thead>
+          <tbody id="adminOrdersBody">
+            <tr>
+              <td colspan="7" class="admin-empty">No orders yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="./admin.js"></script>
+</body>
+</html>
